@@ -244,6 +244,48 @@
       "ascent":9,
       "height":9,
       "chars":["\uF015"]
+    },
+    {
+      "type":"bitmap",
+      "file":"burb:font/ui/crown.png",
+      "ascent":9,
+      "height":9,
+      "chars":["\uC000"]
+    },
+    {
+      "type":"bitmap",
+      "file":"burb:font/ui/skull.png",
+      "ascent":9,
+      "height":9,
+      "chars":["\uC001"]
+    },
+    {
+      "type":"bitmap",
+      "file":"burb:font/ui/cactus_sprite.png",
+      "ascent":9,
+      "height":9,
+      "chars":["\uC002"]
+    },
+    {
+      "type":"bitmap",
+      "file":"burb:font/ui/chomper_sprite.png",
+      "ascent":9,
+      "height":9,
+      "chars":["\uC003"]
+    },
+    {
+      "type":"bitmap",
+      "file":"burb:font/ui/peashooter_sprite.png",
+      "ascent":9,
+      "height":9,
+      "chars":["\uC004"]
+    },
+    {
+      "type":"bitmap",
+      "file":"burb:font/ui/sunflower_sprite.png",
+      "ascent":9,
+      "height":9,
+      "chars":["\uC005"]
     }
   ]
 }
