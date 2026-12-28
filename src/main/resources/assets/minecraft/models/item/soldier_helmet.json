@@ -154,7 +154,7 @@
 	"display": {
 		"gui": {
 			"rotation": [19, -153, 0],
-			"translation": [0, 2.25, 0],
+			"translation": [0, -1, 0],
 			"scale": [1.02, 1.02, 1.02]
 		},
 		"head": {
